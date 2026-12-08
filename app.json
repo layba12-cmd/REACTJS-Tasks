@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "React Native Starter",
+    "slug": "reactnative-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic"
+  }
+}
